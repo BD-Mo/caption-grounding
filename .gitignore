@@ -1,0 +1,15 @@
+# 忽略缓存文件夹
+cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# 忽略大型模型文件
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# 其他
+.DS_Store
+*.log
